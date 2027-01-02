@@ -152,6 +152,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0014-longest-common-prefix](https://github.com/WoochangShin98/leetcode/tree/master/0014-longest-common-prefix) |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/WoochangShin98/leetcode/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0122-best-time-to-buy-and-sell-stock-ii](https://github.com/WoochangShin98/leetcode/tree/master/0122-best-time-to-buy-and-sell-stock-ii) |
+| [0189-rotate-array](https://github.com/WoochangShin98/leetcode/tree/master/0189-rotate-array) |
 | [1929-concatenation-of-array](https://github.com/WoochangShin98/leetcode/tree/master/1929-concatenation-of-array) |
 ## Simulation
 |  |
@@ -167,6 +168,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0009-palindrome-number](https://github.com/WoochangShin98/leetcode/tree/master/0009-palindrome-number) |
 | [0013-roman-to-integer](https://github.com/WoochangShin98/leetcode/tree/master/0013-roman-to-integer) |
+| [0189-rotate-array](https://github.com/WoochangShin98/leetcode/tree/master/0189-rotate-array) |
 ## Polygons
 |  |
 | ------- |
@@ -201,6 +203,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/WoochangShin98/leetcode/tree/master/0026-remove-duplicates-from-sorted-array) |
+| [0189-rotate-array](https://github.com/WoochangShin98/leetcode/tree/master/0189-rotate-array) |
 ## Dynamic Programming
 |  |
 | ------- |
